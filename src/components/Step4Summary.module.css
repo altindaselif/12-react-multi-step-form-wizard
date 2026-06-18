@@ -1,0 +1,115 @@
+.summaryWrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 3.2rem;
+}
+
+.summaryContainer {
+  background-color: var(--blue-50);
+  padding: 1.6rem 2.4rem;
+  border-radius: 0.8rem;
+}
+
+.summaryPlanContainer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.summaryPlanDetails {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.8rem;
+}
+
+.summaryPlanTitle {
+  font: var(--tp-3m);
+  color: var(--blue-950);
+}
+
+.summaryChangeButton {
+  font: var(--tp-4r);
+  color: var(--gray-500);
+  text-decoration: underline; /* Tasarımda genelde altı çizili olur */
+  transition: color 0.3s ease;
+}
+
+.summaryChangeButton:hover {
+  color: var(--purple-600);
+}
+
+.summaryPlanPrice {
+  color: var(--blue-950);
+  font: var(--tp-3m);
+  font-weight: 700;
+}
+
+.summaryDivider {
+  border: none;
+  border-top: 0.1rem solid var(--gray-500);
+  opacity: 0.2;
+  margin: 1.6rem 0;
+}
+
+.summaryAddonsContainer {
+  display: flex;
+  flex-direction: column;
+  gap: 1.6rem;
+}
+
+.summaryAddonRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.summaryAddonName {
+  font: var(--tp-4r);
+  color: var(--gray-500);
+}
+
+.summaryAddonPrice {
+  font: var(--tp-4r);
+  color: var(--blue-950);
+}
+
+.summaryTotalContainer {
+  padding: 0 2.4rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.summaryTotalText {
+  font: var(--tp-4r);
+  color: var(--gray-500);
+}
+
+.summaryTotalPrice {
+  font: var(--tp-2);
+  color: var(--purple-600);
+}
+
+@media (max-width: 24em) {
+  .summaryWrapper {
+    gap: 2.4rem;
+  }
+
+  .summaryPlanDetails {
+    gap: 0.2rem;
+  }
+
+  .summaryPlanTitle {
+    font: var(--tp-4m);
+  }
+
+  .summaryPlanPrice {
+    font: var(--tp-4b);
+  }
+
+  .summaryTotalPrice {
+    font: var(--tp-3m);
+    font-weight: 700;
+  }
+}

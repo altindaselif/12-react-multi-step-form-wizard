@@ -1,0 +1,49 @@
+.multiStepContainer {
+  width: 94rem;
+  height: 60rem;
+  background-color: var(--white);
+  border-radius: 1.5rem;
+  box-shadow: 0 1.5rem 3.5rem rgba(0, 0, 0, 0.07);
+  padding: 1.6rem;
+  display: flex;
+}
+
+.stepContentContainer {
+  flex: 1;
+  padding: 4rem 8rem;
+  display: flex;
+  flex-direction: column;
+}
+
+@media (max-width: 48em) {
+  .multiStepContainer {
+    width: 68.6rem;
+    height: 60rem;
+  }
+
+  .stepContentContainer {
+    height: 100%;
+    padding: 4rem;
+  }
+}
+
+@media (max-width: 24em) {
+  .multiStepContainer {
+    width: 100%;
+    height: auto;
+    padding: 0;
+    background-color: transparent;
+    box-shadow: none;
+    flex-direction: column;
+  }
+
+  .stepContentContainer {
+    margin: -7.2rem 1.6rem 10rem 1.6rem;
+    padding: 3.2rem 2.4rem;
+    background-color: var(--white);
+    border-radius: 1rem;
+    box-shadow: 0 1.5rem 3.5rem rgba(0, 0, 0, 0.05);
+    position: relative;
+    z-index: 10;
+  }
+}

@@ -1,0 +1,24 @@
+.stepHeaderContainer {
+  margin-bottom: 4rem;
+}
+
+.stepMainTitle {
+  font: var(--tp-1);
+  color: var(--blue-950);
+  margin-bottom: 0.8rem;
+}
+
+.stepDescriptionText {
+  font: var(--tp-3r);
+  color: var(--gray-500);
+}
+
+@media (max-width: 24em) {
+  .stepHeaderContainer {
+    margin-bottom: 2.4rem;
+  }
+
+  .stepMainTitle {
+    font: var(--tp-2);
+  }
+}

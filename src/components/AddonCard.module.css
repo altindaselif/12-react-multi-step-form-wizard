@@ -1,0 +1,91 @@
+.addonCardLabel {
+  background-color: var(--white);
+  border: 0.1rem solid var(--purple-200);
+  border-radius: 1rem;
+  padding: 1.6rem 2.4rem;
+  cursor: pointer;
+
+  display: flex;
+  align-items: center;
+  gap: 2.4rem;
+  transition: all 0.3s ease;
+}
+
+.addonCardLabel:hover {
+  border-color: var(--purple-600);
+}
+
+.addonCardLabel:has(.addonCheckboxInput:checked),
+.addonCardLabel.active {
+  border-color: var(--purple-600);
+  background-color: var(--blue-50);
+}
+
+.addonCheckboxInput {
+  appearance: none;
+  -webkit-appearance: none;
+  width: 2rem;
+  height: 2rem;
+  border: 0.1rem solid var(--purple-200);
+  border-radius: 0.4rem;
+  background-color: var(--white);
+  cursor: pointer;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: all 0.3s ease;
+}
+
+.addonCheckboxInput:checked {
+  background-color: var(--purple-600);
+  border-color: var(--purple-600);
+  background-image: url("./images/icon-checkmark.svg");
+  background-repeat: no-repeat;
+  background-position: center;
+}
+
+.addonDetailsContainer {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+}
+
+.addonTitle {
+  font: var(--tp-3m);
+  color: var(--blue-950);
+}
+
+.addonSubtitle {
+  font: var(--tp-4r);
+  color: var(--gray-500);
+}
+
+.addonPrice {
+  font: var(--tp-4r);
+  color: var(--purple-600);
+}
+
+@media (max-width: 24em) {
+  .addonCardLabel {
+    padding: 1.2rem 1.6rem;
+    gap: 1.6rem;
+  }
+
+  .addonDetailsContainer {
+    gap: 0;
+  }
+
+  .addonTitle {
+    font: var(--tp-4m);
+  }
+
+  .addonSubtitle {
+    font: var(--tp-5);
+  }
+
+  .addonPrice {
+    font: var(--tp-5);
+  }
+}

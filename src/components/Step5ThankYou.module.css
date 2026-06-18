@@ -1,0 +1,46 @@
+.successContentContainer {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.successIcon {
+  width: 8rem;
+  height: 8rem;
+  margin-bottom: 3.2rem;
+}
+
+.successTitle {
+  font: var(--tp-1);
+  color: var(--blue-950);
+  margin-bottom: 1.6rem;
+}
+
+.successDescriptionText {
+  font: var(--tp-3r);
+  color: var(--gray-500);
+  line-height: 2.5rem;
+  max-width: 45rem;
+}
+
+@media (max-width: 48em) {
+  .successContentContainer {
+    margin: auto;
+  }
+}
+
+@media (max-width: 24em) {
+  .successIcon {
+    width: 5.6rem;
+    height: 5.6rem;
+    margin-bottom: 2.4rem;
+  }
+
+  .successTitle {
+    font: var(--tp-2);
+    margin-bottom: 0.8rem;
+  }
+}

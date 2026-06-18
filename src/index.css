@@ -1,0 +1,102 @@
+:root {
+  /* Colors */
+  --white: #fff;
+  --black: #000;
+  --gray-500: #9699aa;
+  --orange-300: #ffaf7e;
+
+  --red-500: #ee374a;
+  --red-450: #e96170;
+  --red-400: #f9818e;
+
+  --purple-600: #483eff;
+  --purple-500: #6259ff;
+  --purple-400: #928cff;
+  --purple-200: #d6d9e6;
+
+  --blue-950: #022959;
+  --blue-700: #164a8a;
+  --blue-300: #abbcff;
+  --blue-200: #bee2fd;
+  --blue-100: #eff5ff;
+  --blue-50: #f8f9ff;
+
+  /* Typography - Font Family */
+  --font-family: "Ubuntu", sans-serif;
+
+  /* Text Presets */
+  /* Weight Size/Line-Height Family */
+  --tp-1: 700 3.2rem/1.2 var(--font-family);
+  --tp-2: 700 2.4rem/1.2 var(--font-family);
+  --tp-3m: 500 1.6rem/1.2 var(--font-family);
+  --tp-3r: 400 1.6rem/1.5 var(--font-family);
+  --tp-4b: 700 1.4rem/1.2 var(--font-family);
+  --tp-4b-letter-spacing: 0.1rem;
+  --tp-4m: 500 1.4rem/1.5 var(--font-family);
+  --tp-4r: 400 1.4rem/1.2 var(--font-family);
+  --tp-5: 400 1.2rem/1.2 var(--font-family);
+
+  /* Spacing */
+  --spacing-700: 5.6rem;
+  --spacing-500: 4rem;
+  --spacing-400: 3.2rem;
+  --spacing-300: 2.4rem;
+  --spacing-200: 1.6rem;
+  --spacing-100: 0.8rem;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  /* font-size: 10px; */
+  /* 10px / 16px = 0.625 = 62.5% */
+  /* Percentage of user's browser font-size setting */
+  font-size: 62.5%;
+}
+
+body {
+  color: var(--gray-500);
+  background-color: var(--blue-100);
+  font-family: var(--font-family);
+}
+
+#root {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+button {
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-family: inherit;
+}
+
+.visuallyHidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+@media (max-width: 24em) {
+  #root {
+    align-items: flex-start;
+  }
+}

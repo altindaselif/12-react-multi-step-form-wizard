@@ -1,0 +1,55 @@
+.stepFooterContainer {
+  margin-top: auto;
+  display: flex;
+  align-items: center;
+}
+
+.primaryButton {
+  color: var(--white);
+  font: var(--tp-3m);
+  background-color: var(--blue-950);
+  padding: 1.6rem 2.4rem;
+  border-radius: 0.8rem;
+  margin-left: auto;
+  transition: background-color 0.3s ease;
+}
+
+.primaryButton:hover {
+  background-color: var(--blue-700);
+}
+
+.secondaryButton {
+  font: var(--tp-3m);
+  color: var(--gray-500);
+  transition: color 0.3s ease;
+}
+
+.secondaryButton:hover {
+  color: var(--blue-950);
+}
+
+.confirmButton {
+  color: var(--white);
+  font: var(--tp-3m);
+  background-color: var(--purple-600);
+  padding: 1.4rem 2.4rem;
+  border-radius: 0.8rem;
+  margin-left: auto;
+  transition: background-color 0.3s ease;
+}
+
+.confirmButton:hover {
+  background-color: var(--purple-400);
+}
+
+@media (max-width: 24em) {
+  .stepFooterContainer {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    background-color: var(--white);
+    padding: 1.6rem;
+    margin: 0;
+  }
+}

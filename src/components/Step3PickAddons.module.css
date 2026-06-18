@@ -1,0 +1,11 @@
+.addonsFormContainer {
+  display: flex;
+  flex-direction: column;
+  gap: 1.6rem;
+}
+
+@media (max-width: 24em) {
+  .addonsFormContainer {
+    gap: 0.8rem;
+  }
+}

@@ -1,0 +1,52 @@
+.inputGroupContainer {
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+}
+
+.inputGroupContainer.has-error .errorMessage {
+  opacity: 1;
+}
+
+.inputGroupContainer.has-error .inputField {
+  border-color: var(--red-500);
+}
+
+.inputLabelContainer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.inputLabel {
+  font: var(--tp-4r);
+  color: var(--blue-950);
+}
+
+.errorMessage {
+  font: var(--tp-4b);
+  color: var(--red-500);
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.inputField {
+  width: 100%;
+  color: var(--blue-950);
+  font: var(--tp-3m);
+  border: 0.1rem solid var(--purple-200);
+  border-radius: 0.8rem;
+  padding: 1.2rem 1.6rem;
+  outline: none;
+  cursor: pointer;
+  transition: border-color 0.3s ease;
+}
+
+.inputField::placeholder {
+  color: var(--gray-500);
+  font: var(--tp-3m);
+}
+
+.inputField:focus {
+  border-color: var(--purple-600);
+}

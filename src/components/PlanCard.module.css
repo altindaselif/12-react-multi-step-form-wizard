@@ -1,0 +1,74 @@
+.planCardLabel {
+  flex: 1;
+  height: 16rem;
+  border: 0.1rem solid var(--purple-200);
+  border-radius: 0.8rem;
+  background-color: var(--white);
+  padding: 1.6rem;
+  cursor: pointer;
+
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  transition: all 0.3s ease;
+}
+
+.planCardLabel:hover {
+  border-color: var(--purple-600);
+}
+
+.planIcon {
+  width: 4rem;
+  height: 4rem;
+}
+
+.planRadioInput:checked + .planCardLabel {
+  border-color: var(--purple-600);
+  background-color: var(--blue-50);
+}
+
+.planDetailsContainer {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+  margin-top: auto;
+}
+
+.planTitle {
+  font: var(--tp-3m);
+  color: var(--blue-950);
+}
+
+.planPrice {
+  font: var(--tp-4r);
+  color: var(--gray-500);
+}
+
+.planBonus {
+  font: var(--tp-5);
+  color: var(--blue-950);
+  opacity: 1;
+  transition: opacity 0.3s ease;
+}
+
+.invisible {
+  opacity: 0;
+  pointer-events: none;
+}
+
+@media (max-width: 48em) {
+  .planCardLabel {
+    flex-direction: row;
+    align-items: center;
+    gap: 1.6rem;
+    padding: 1.6rem;
+  }
+
+  .planIcon {
+    margin-bottom: 0;
+  }
+
+  .planDetailsContainer {
+    margin-top: 0;
+  }
+}

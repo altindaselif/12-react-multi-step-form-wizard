@@ -1,0 +1,21 @@
+.planFormContainer {
+  display: flex;
+  flex-direction: column;
+  gap: 3.2rem;
+}
+
+.planCardsContainer {
+  display: flex;
+  gap: 1.6rem;
+}
+
+@media (max-width: 48em) {
+  .planFormContainer {
+    gap: 2.4rem;
+  }
+
+  .planCardsContainer {
+    flex-direction: column;
+    gap: 0.8rem;
+  }
+}
