@@ -1,8 +1,13 @@
 import styles from "./AddonCard.module.css";
+import checkmarkIcon from "../assets/icon-checkmark.svg";
 
 function AddonCard({ id, title, subtitle, price, checked, onChange }) {
   return (
-    <label className={`${styles.addonCardLabel} ${checked ? styles.active : ""}`} htmlFor={id}>
+    <label
+      className={`${styles.addonCardLabel} ${checked ? styles.active : ""}`}
+      htmlFor={id}
+      style={{ "--bg-checkmark": `url("${checkmarkIcon}")` }}
+    >
       <div className={styles.addonCheckboxContainer}>
         <input type="checkbox" id={id} className={styles.addonCheckboxInput} checked={checked} onChange={onChange} />
       </div>

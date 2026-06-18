@@ -1,4 +1,6 @@
 import styles from "./Sidebar.module.css";
+import bgDesktop from "../assets/bg-sidebar-desktop.svg";
+import bgMobile from "../assets/bg-sidebar-mobile.svg";
 
 const STEPS = [
   { id: 1, subtitle: "STEP 1", title: "YOUR INFO" },
@@ -9,7 +11,13 @@ const STEPS = [
 
 function Sidebar({ currentStep }) {
   return (
-    <aside className={styles.sideWrapper}>
+    <aside
+      className={styles.sideWrapper}
+      style={{
+        "--bg-desktop": `url("${bgDesktop}")`,
+        "--bg-mobile": `url("${bgMobile}")`,
+      }}
+    >
       <div className={styles.sideListContainer}>
         {STEPS.map((step) => (
           <div

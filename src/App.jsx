@@ -66,7 +66,7 @@ function App() {
       isValid = false;
     }
 
-    const phoneRegex = /^\+?\(?[0-9]{3}\)?[-.\s]?[0-9]{3}[-.\s]?[0-9]{4,6}$/;
+    const phoneRegex = /^\+?[0-9\s\-()]{9,20}$/;
     if (!formData.phone.trim()) {
       newErrors.phone = "This field is required";
       isValid = false;

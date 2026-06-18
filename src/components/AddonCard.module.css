@@ -40,7 +40,7 @@
 .addonCheckboxInput:checked {
   background-color: var(--purple-600);
   border-color: var(--purple-600);
-  background-image: url("./images/icon-checkmark.svg");
+  background-image: var(--bg-checkmark);
   background-repeat: no-repeat;
   background-position: center;
 }
